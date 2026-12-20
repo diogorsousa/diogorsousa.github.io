@@ -3,651 +3,118 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Diogo Sousa — Indie Developer</title>
-    <meta name="description" content="Diogo Sousa · Indie developer em Portugal. Encontra as minhas experiências Fortnite, coleção LEGO® e redes sociais.">
-    <meta name="theme-color" content="#eceef1" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#0b0c0e" media="(prefers-color-scheme: dark)">
+    <title>Diogo Sousa</title>
+    <meta name="description" content="Diogo Sousa — projetos, Fortnite e redes sociais.">
+    <meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)">
 
     <!-- Open Graph -->
     <meta property="og:type" content="profile">
     <meta property="og:title" content="Diogo Sousa">
-    <meta property="og:description" content="Indie developer, Portugal · Experiências Fortnite, LEGO® e redes sociais.">
+    <meta property="og:description" content="Projetos, Fortnite e redes sociais.">
     <meta property="og:image" content="assets/avatar.jpg">
 
     <!-- Favicon (monograma DS) -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23000'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23fff' font-family='system-ui,sans-serif' font-weight='800' font-size='28' letter-spacing='-1'%3EDS%3C/text%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23141311'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f6f4ef' font-family='system-ui,sans-serif' font-weight='800' font-size='28' letter-spacing='-1'%3EDS%3C/text%3E%3C/svg%3E">
 
     <!-- Typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
 
-    <style>
-        :root {
-            --bg: #eceef1;
-            --bg-accent: rgba(255, 255, 255, 0.7);
-            --surface: #ffffff;
-            --surface-hover: #fbfcfd;
-            --text: #0f1115;
-            --text-secondary: #5a6270;
-            --border: rgba(15, 17, 21, 0.08);
-            --border-hover: rgba(15, 17, 21, 0.16);
-            --shadow: 0 1px 2px rgba(15, 17, 21, 0.04), 0 6px 20px rgba(15, 17, 21, 0.04);
-            --shadow-hover: 0 2px 4px rgba(15, 17, 21, 0.05), 0 14px 32px rgba(15, 17, 21, 0.08);
-            --pill-bg: rgba(15, 17, 21, 0.05);
-            --pill-hover: rgba(15, 17, 21, 0.1);
-            --lego-bg: #fff1f1;
-            --lego-fg: #d92626;
-            --mail-bg: #eef4ff;
-            --mail-fg: #1d4ed8;
-            --ok-bg: #ecfdf3;
-            --ok-fg: #047857;
-            --ring: rgba(15, 17, 21, 0.12);
-            --radius-lg: 20px;
-            --radius-md: 16px;
-            --radius-sm: 12px;
-        }
-
-        @media (prefers-color-scheme: dark) {
-            :root:not([data-theme="light"]) {
-                --bg: #0b0c0e;
-                --bg-accent: rgba(255, 255, 255, 0.03);
-                --surface: #15171c;
-                --surface-hover: #1b1e24;
-                --text: #f3f4f6;
-                --text-secondary: #98a0ad;
-                --border: rgba(255, 255, 255, 0.08);
-                --border-hover: rgba(255, 255, 255, 0.18);
-                --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 24px rgba(0, 0, 0, 0.28);
-                --shadow-hover: 0 2px 6px rgba(0, 0, 0, 0.4), 0 16px 36px rgba(0, 0, 0, 0.42);
-                --pill-bg: rgba(255, 255, 255, 0.07);
-                --pill-hover: rgba(255, 255, 255, 0.13);
-                --lego-bg: rgba(239, 68, 68, 0.14);
-                --lego-fg: #f87171;
-                --mail-bg: rgba(59, 130, 246, 0.15);
-                --mail-fg: #60a5fa;
-                --ok-bg: rgba(16, 185, 129, 0.15);
-                --ok-fg: #34d399;
-                --ring: rgba(255, 255, 255, 0.14);
-            }
-        }
-
-        :root[data-theme="dark"] {
-            --bg: #0b0c0e;
-            --bg-accent: rgba(255, 255, 255, 0.03);
-            --surface: #15171c;
-            --surface-hover: #1b1e24;
-            --text: #f3f4f6;
-            --text-secondary: #98a0ad;
-            --border: rgba(255, 255, 255, 0.08);
-            --border-hover: rgba(255, 255, 255, 0.18);
-            --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 24px rgba(0, 0, 0, 0.28);
-            --shadow-hover: 0 2px 6px rgba(0, 0, 0, 0.4), 0 16px 36px rgba(0, 0, 0, 0.42);
-            --pill-bg: rgba(255, 255, 255, 0.07);
-            --pill-hover: rgba(255, 255, 255, 0.13);
-            --lego-bg: rgba(239, 68, 68, 0.14);
-            --lego-fg: #f87171;
-            --mail-bg: rgba(59, 130, 246, 0.15);
-            --mail-fg: #60a5fa;
-            --ok-bg: rgba(16, 185, 129, 0.15);
-            --ok-fg: #34d399;
-            --ring: rgba(255, 255, 255, 0.14);
-        }
-
-        *, *::before, *::after {
-            box-sizing: border-box;
-        }
-
-        html, body {
-            margin: 0;
-            padding: 0;
-            min-height: 100%;
-        }
-
-        body {
-            font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            background-color: var(--bg);
-            background-image:
-                radial-gradient(640px circle at 50% -80px, var(--bg-accent), transparent 70%);
-            color: var(--text);
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            padding: 28px 20px 44px;
-            transition: background-color 0.25s ease, color 0.25s ease;
-        }
-
-        .top-bar {
-            width: 100%;
-            max-width: 500px;
-            display: flex;
-            justify-content: flex-end;
-            margin-bottom: 8px;
-        }
-
-        .theme-toggle {
-            appearance: none;
-            width: 40px;
-            height: 40px;
-            border-radius: 999px;
-            border: 1px solid var(--border);
-            background: var(--surface);
-            color: var(--text);
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            box-shadow: var(--shadow);
-            transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
-        }
-
-        .theme-toggle:hover {
-            transform: translateY(-1px);
-            border-color: var(--border-hover);
-        }
-
-        .theme-toggle:focus-visible {
-            outline: 2px solid var(--text);
-            outline-offset: 2px;
-        }
-
-        .icon-sun { display: none; }
-        .icon-moon { display: block; }
-
-        @media (prefers-color-scheme: dark) {
-            :root:not([data-theme="light"]) .icon-sun { display: block; }
-            :root:not([data-theme="light"]) .icon-moon { display: none; }
-        }
-        :root[data-theme="dark"] .icon-sun { display: block; }
-        :root[data-theme="dark"] .icon-moon { display: none; }
-
-        main {
-            width: 100%;
-            max-width: 500px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-
-        /* Profile header */
-        .profile {
-            text-align: center;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            margin-bottom: 28px;
-            animation: fadeUp 0.5s ease both;
-        }
-
-        .avatar-wrap {
-            width: 96px;
-            height: 96px;
-            border-radius: 50%;
-            padding: 3px;
-            background: var(--surface);
-            border: 1px solid var(--ring);
-            box-shadow: var(--shadow);
-            margin-bottom: 16px;
-        }
-
-        .avatar {
-            width: 100%;
-            height: 100%;
-            border-radius: 50%;
-            object-fit: cover;
-            display: block;
-            background: #000;
-        }
-
-        h1 {
-            margin: 0;
-            font-size: 1.625rem;
-            font-weight: 700;
-            letter-spacing: -0.025em;
-            line-height: 1.2;
-        }
-
-        /* Social icons */
-        .socials {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            margin-top: 20px;
-        }
-
-        .social-link {
-            width: 42px;
-            height: 42px;
-            border-radius: 50%;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--text);
-            background: var(--surface);
-            border: 1px solid var(--border);
-            box-shadow: var(--shadow);
-            text-decoration: none;
-            transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
-        }
-
-        .social-link:hover {
-            transform: translateY(-2px);
-            border-color: var(--border-hover);
-            box-shadow: var(--shadow-hover);
-        }
-
-        .social-link:focus-visible {
-            outline: 2px solid var(--text);
-            outline-offset: 2px;
-        }
-
-        /* Link cards stack */
-        .links {
-            width: 100%;
-            display: flex;
-            flex-direction: column;
-            gap: 14px;
-        }
-
-        .card {
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: var(--radius-lg);
-            box-shadow: var(--shadow);
-            text-decoration: none;
-            color: inherit;
-            overflow: hidden;
-            transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
-            animation: fadeUp 0.55s ease both;
-        }
-
-        .card:nth-child(1) { animation-delay: 0.08s; }
-        .card:nth-child(2) { animation-delay: 0.16s; }
-        .card:nth-child(3) { animation-delay: 0.24s; }
-
-        a.card:hover {
-            transform: translateY(-2px);
-            border-color: var(--border-hover);
-            box-shadow: var(--shadow-hover);
-            background: var(--surface-hover);
-        }
-
-        a.card:focus-visible {
-            outline: 2px solid var(--text);
-            outline-offset: 2px;
-        }
-
-        /* Featured Fortnite card */
-        .featured-media {
-            position: relative;
-            width: 100%;
-            aspect-ratio: 16 / 9;
-            overflow: hidden;
-            background: #1a1033;
-        }
-
-        .featured-media img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-            transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
-        }
-
-        .card:hover .featured-media img {
-            transform: scale(1.03);
-        }
-
-        .card-row {
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            padding: 16px 18px;
-        }
-
-        .card-icon {
-            width: 44px;
-            height: 44px;
-            border-radius: var(--radius-sm);
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-        }
-
-        .card-icon.lego {
-            background: var(--lego-bg);
-            color: var(--lego-fg);
-        }
-
-        .card-icon.mail {
-            background: var(--mail-bg);
-            color: var(--mail-fg);
-        }
-
-        .card-content {
-            flex: 1;
-            min-width: 0;
-        }
-
-        .card-title {
-            margin: 0;
-            font-size: 1rem;
-            font-weight: 600;
-            letter-spacing: -0.01em;
-            line-height: 1.3;
-        }
-
-        .card-subtitle {
-            margin: 2px 0 0;
-            font-size: 0.85rem;
-            color: var(--text-secondary);
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-        }
-
-        .arrow {
-            color: var(--text-secondary);
-            flex-shrink: 0;
-            transition: transform 0.2s ease, color 0.2s ease;
-        }
-
-        a.card:hover .arrow {
-            color: var(--text);
-            transform: translate(2px, -2px);
-        }
-
-        /* Contact card with copy button */
-        .contact-card {
-            display: flex;
-            align-items: center;
-            padding: 8px 10px 8px 8px;
-            gap: 8px;
-        }
-
-        .contact-link {
-            flex: 1;
-            min-width: 0;
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            padding: 8px 10px;
-            border-radius: var(--radius-md);
-            text-decoration: none;
-            color: inherit;
-            transition: background-color 0.2s ease;
-        }
-
-        .contact-link:hover {
-            background: var(--pill-bg);
-        }
-
-        .contact-link:focus-visible {
-            outline: 2px solid var(--text);
-            outline-offset: 2px;
-        }
-
-        .copy-btn {
-            appearance: none;
-            border: 1px solid var(--border);
-            background: var(--pill-bg);
-            color: var(--text);
-            font-family: inherit;
-            font-size: 0.82rem;
-            font-weight: 600;
-            padding: 9px 13px;
-            border-radius: var(--radius-sm);
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            cursor: pointer;
-            flex-shrink: 0;
-            transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
-        }
-
-        .copy-btn:hover {
-            background: var(--pill-hover);
-            border-color: var(--border-hover);
-        }
-
-        .copy-btn:focus-visible {
-            outline: 2px solid var(--text);
-            outline-offset: 2px;
-        }
-
-        .copy-btn.copied {
-            background: var(--ok-bg);
-            color: var(--ok-fg);
-            border-color: transparent;
-        }
-
-        footer {
-            margin-top: 32px;
-            text-align: center;
-            font-size: 0.82rem;
-            color: var(--text-secondary);
-            animation: fadeUp 0.6s ease 0.3s both;
-        }
-
-        footer a {
-            color: inherit;
-            text-decoration: none;
-            border-bottom: 1px solid transparent;
-            transition: color 0.2s ease, border-color 0.2s ease;
-        }
-
-        footer a:hover {
-            color: var(--text);
-            border-bottom-color: currentColor;
-        }
-
-        @keyframes fadeUp {
-            from {
-                opacity: 0;
-                transform: translateY(10px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            *, *::before, *::after {
-                animation-duration: 0.01ms !important;
-                animation-iteration-count: 1 !important;
-                transition-duration: 0.01ms !important;
-            }
-        }
-
-        @media (max-width: 420px) {
-            body {
-                padding: 20px 16px 36px;
-            }
-            .contact-card {
-                flex-wrap: wrap;
-                padding: 10px;
-            }
-            .contact-link {
-                width: 100%;
-                padding: 6px 4px;
-            }
-            .copy-btn {
-                width: 100%;
-                justify-content: center;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
-    <div class="top-bar">
-        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alternar tema claro/escuro" title="Alternar tema">
-            <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-            </svg>
-            <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="4"/>
-                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
-            </svg>
-        </button>
-    </div>
-
-    <main>
-        <header class="profile">
-            <div class="avatar-wrap">
-                <img class="avatar" src="assets/avatar.jpg" alt="Diogo Sousa" width="90" height="90">
-            </div>
-            <h1>Diogo Sousa</h1>
-
-            <nav class="socials" aria-label="Redes sociais">
-                <a class="social-link" href="https://instagram.com/diogo_sousa" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
-                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-                        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
-                    </svg>
-                </a>
-                <a class="social-link" href="https://www.github.com/diogorsousa" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
-                    </svg>
-                </a>
-                <a class="social-link" href="https://x.com/itsdiogosousa" target="_blank" rel="noopener noreferrer" aria-label="X" title="X">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-                    </svg>
-                </a>
-                <a class="social-link" href="https://www.youtube.com/c/DiogoSousa" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-                    </svg>
-                </a>
-            </nav>
-        </header>
-
-        <section class="links" aria-label="Links em destaque">
-            <!-- Fortnite -->
-            <a class="card" href="https://www.fortnite.com/@ribatexanos" target="_blank" rel="noopener noreferrer">
-                <div class="featured-media">
-                    <img src="assets/fortnite.jpg" alt="Experiências Fortnite — @ribatexanos" loading="eager">
-                </div>
-                <div class="card-row">
-                    <div class="card-content">
-                        <p class="card-title">Experiências Fortnite</p>
-                        <p class="card-subtitle">fortnite.com/@ribatexanos</p>
+<body data-page="home">
+    <div class="container">
+        <main>
+            <header class="profile">
+                <div class="profile-bar">
+                    <div class="profile-top">
+                        <img class="avatar" src="assets/avatar.jpg" alt="Diogo Sousa" width="64" height="64">
+                        <h1>Diogo Sousa</h1>
                     </div>
-                    <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <line x1="7" y1="17" x2="17" y2="7"/>
-                        <polyline points="7 7 17 7 17 17"/>
-                    </svg>
+                    <div class="top-actions">
+                        <button class="lang-toggle" id="langToggle" type="button" aria-label="Mudar idioma para inglês" title="Mudar idioma para inglês">PT</button>
+                        <button class="theme-toggle" id="themeToggle" type="button" data-i18n-aria="theme.toggle" aria-label="Alternar tema claro/escuro" title="Alternar tema claro/escuro">
+                            <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                            </svg>
+                            <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="4"/>
+                                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+                            </svg>
+                        </button>
+                    </div>
                 </div>
-            </a>
 
-            <!-- LEGO Pinterest -->
-            <a class="card" href="https://www.pinterest.pt/diogosousa27/lego/" target="_blank" rel="noopener noreferrer">
-                <div class="card-row">
-                    <div class="card-icon lego" aria-hidden="true">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/>
+                <nav class="socials" aria-label="Redes sociais">
+                    <a class="social-link" href="https://instagram.com/diogo_sousa" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
                         </svg>
-                    </div>
-                    <div class="card-content">
-                        <p class="card-title">LEGO® cá de casa</p>
-                        <p class="card-subtitle">pinterest.pt/diogosousa27/lego</p>
-                    </div>
-                    <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <line x1="7" y1="17" x2="17" y2="7"/>
-                        <polyline points="7 7 17 7 17 17"/>
-                    </svg>
-                </div>
-            </a>
-
-            <!-- Email / Contacto -->
-            <div class="card contact-card">
-                <a class="contact-link" href="mailto:contact.diogosousa@gmail.com">
-                    <div class="card-icon mail" aria-hidden="true">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    </a>
+                    <a class="social-link" href="https://www.github.com/diogorsousa" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
+                        </svg>
+                    </a>
+                    <a class="social-link" href="https://x.com/itsdiogosousa" target="_blank" rel="noopener noreferrer" aria-label="X" title="X">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                        </svg>
+                    </a>
+                    <a class="social-link" href="https://www.youtube.com/c/DiogoSousa" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                        </svg>
+                    </a>
+                    <a class="social-link" href="mailto:contact.diogosousa@gmail.com" aria-label="Email" title="contact.diogosousa@gmail.com">
+                        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <rect width="20" height="16" x="2" y="4" rx="2"/>
                             <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
                         </svg>
-                    </div>
-                    <div class="card-content">
-                        <p class="card-title">Contacto</p>
-                        <p class="card-subtitle">contact.diogosousa@gmail.com</p>
-                    </div>
-                </a>
-                <button class="copy-btn" id="copyEmail" type="button" data-email="contact.diogosousa@gmail.com" aria-label="Copiar email">
-                    <svg id="copyIcon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/>
-                        <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
-                    </svg>
-                    <span id="copyLabel">Copiar</span>
-                </button>
-            </div>
-        </section>
-    </main>
+                    </a>
+                </nav>
+            </header>
 
-    <footer>
-        <span>© <span id="year">2026</span> Diogo Sousa</span>
-    </footer>
+            <section class="editorial-list" aria-label="Links">
+                <!-- Fortnite -->
+                <div class="list-item">
+                    <a class="list-link" href="https://www.fortnite.com/@ribatexanos" target="_blank" rel="noopener noreferrer">
+                        <div>
+                            <p class="item-title" data-i18n="home.fortnite.title">Fortnite</p>
+                            <p class="item-meta">fortnite.com/@ribatexanos</p>
+                        </div>
+                        <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="7" y1="17" x2="17" y2="7"/>
+                            <polyline points="7 7 17 7 17 17"/>
+                        </svg>
+                    </a>
+                </div>
 
-    <script>
-        (() => {
-            const root = document.documentElement;
-            const toggle = document.getElementById("themeToggle");
-            const saved = localStorage.getItem("theme");
-            if (saved === "light" || saved === "dark") {
-                root.setAttribute("data-theme", saved);
-            }
+                <!-- Projetos (página dedicada) -->
+                <div class="list-item">
+                    <a class="list-link" href="projetos.html">
+                        <div>
+                            <p class="item-title" data-i18n="home.projects.title">Projetos</p>
+                            <p class="item-meta" data-i18n="home.projects.subtitle">Repositórios públicos no GitHub</p>
+                        </div>
+                        <svg class="arrow right" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="5" y1="12" x2="19" y2="12"/>
+                            <polyline points="12 5 19 12 12 19"/>
+                        </svg>
+                    </a>
+                </div>
+            </section>
+        </main>
 
-            toggle.addEventListener("click", () => {
-                const current = root.getAttribute("data-theme");
-                const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-                const isDark = current ? current === "dark" : prefersDark;
-                const next = isDark ? "light" : "dark";
-                root.setAttribute("data-theme", next);
-                localStorage.setItem("theme", next);
-            });
+        <footer>
+            <span>© <span id="year">2026</span> Diogo Sousa</span>
+        </footer>
+    </div>
 
-            const copyBtn = document.getElementById("copyEmail");
-            const copyLabel = document.getElementById("copyLabel");
-            const copyIcon = document.getElementById("copyIcon");
-            const defaultIcon = copyIcon.innerHTML;
-            const checkIcon = '<polyline points="20 6 9 17 4 12"/>';
-            let timer;
-
-            copyBtn.addEventListener("click", async () => {
-                const email = copyBtn.dataset.email;
-                try {
-                    await navigator.clipboard.writeText(email);
-                } catch {
-                    const ta = document.createElement("textarea");
-                    ta.value = email;
-                    ta.setAttribute("readonly", "");
-                    ta.style.position = "absolute";
-                    ta.style.left = "-9999px";
-                    document.body.appendChild(ta);
-                    ta.select();
-                    document.execCommand("copy");
-                    document.body.removeChild(ta);
-                }
-                copyBtn.classList.add("copied");
-                copyLabel.textContent = "Copiado";
-                copyIcon.innerHTML = checkIcon;
-                clearTimeout(timer);
-                timer = setTimeout(() => {
-                    copyBtn.classList.remove("copied");
-                    copyLabel.textContent = "Copiar";
-                    copyIcon.innerHTML = defaultIcon;
-                }, 2000);
-            });
-
-            document.getElementById("year").textContent = new Date().getFullYear();
-        })();
-    </script>
+    <script src="assets/app.js"></script>
 </body>
 </html>
