@@ -195,24 +195,6 @@ body {
     gap: 16px;
 }
 
-.profile-top {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    min-width: 0;
-}
-
-.avatar {
-    width: 64px;
-    height: 64px;
-    border-radius: 50%;
-    object-fit: cover;
-    display: block;
-    background: #000;
-    border: 1px solid var(--rule);
-    flex-shrink: 0;
-}
-
 h1 {
     margin: 0;
     font-family: var(--font-display);
@@ -415,14 +397,7 @@ footer {
     .profile {
         margin-bottom: 32px;
     }
-    .avatar {
-        width: 52px;
-        height: 52px;
-    }
     .profile-bar {
-        gap: 12px;
-    }
-    .profile-top {
         gap: 12px;
     }
     h1 {
