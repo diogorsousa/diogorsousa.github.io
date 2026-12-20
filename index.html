@@ -28,21 +28,7 @@
     <div class="container">
         <main>
             <header class="profile">
-                <div class="profile-bar">
-                    <h1>Diogo Sousa</h1>
-                    <div class="top-actions">
-                        <button class="lang-toggle" id="langToggle" type="button" aria-label="Mudar idioma para inglês" title="Mudar idioma para inglês">PT</button>
-                        <button class="theme-toggle" id="themeToggle" type="button" data-i18n-aria="theme.toggle" aria-label="Alternar tema claro/escuro" title="Alternar tema claro/escuro">
-                            <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-                            </svg>
-                            <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <circle cx="12" cy="12" r="4"/>
-                                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
-                            </svg>
-                        </button>
-                    </div>
-                </div>
+                <h1>Diogo Sousa</h1>
 
                 <p class="page-lead" data-i18n="home.bio">Código, design e ideias em construção.</p>
 
@@ -81,14 +67,14 @@
             <section class="editorial-list" aria-label="Links">
                 <!-- Fortnite -->
                 <div class="list-item">
-                    <a class="list-link" href="https://www.fortnite.com/@ribatexanos" target="_blank" rel="noopener noreferrer">
+                    <a class="list-link" href="fortnite.html">
                         <div>
                             <p class="item-title" data-i18n="home.fortnite.title">Fortnite</p>
-                            <p class="item-meta">fortnite.com/@ribatexanos</p>
+                            <p class="item-meta" data-i18n="home.fortnite.subtitle">Experiências em UEFN</p>
                         </div>
-                        <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <line x1="7" y1="17" x2="17" y2="7"/>
-                            <polyline points="7 7 17 7 17 17"/>
+                        <svg class="arrow right" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="5" y1="12" x2="19" y2="12"/>
+                            <polyline points="12 5 19 12 12 19"/>
                         </svg>
                     </a>
                 </div>
@@ -97,8 +83,8 @@
                 <div class="list-item">
                     <a class="list-link" href="projetos.html">
                         <div>
-                            <p class="item-title" data-i18n="home.projects.title">Projetos</p>
-                            <p class="item-meta" data-i18n="home.projects.subtitle">Repositórios públicos no GitHub</p>
+                            <p class="item-title" data-i18n="home.projects.title">Commits de sofá</p>
+                            <p class="item-meta" data-i18n="home.projects.subtitle">Coisas que foram parar ao GitHub</p>
                         </div>
                         <svg class="arrow right" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <line x1="5" y1="12" x2="19" y2="12"/>
@@ -108,10 +94,6 @@
                 </div>
             </section>
         </main>
-
-        <footer>
-            <span>© <span id="year">2026</span> Diogo Sousa</span>
-        </footer>
     </div>
 
     <script src="assets/app.js"></script>

@@ -3,114 +3,68 @@
         pt: {
             "meta.home.title": "Diogo Sousa",
             "meta.home.desc": "Diogo Sousa — projetos, Fortnite e redes sociais.",
-            "meta.projects.title": "Projetos — Diogo Sousa",
+            "meta.projects.title": "Commits de sofá — Diogo Sousa",
             "meta.projects.desc": "Lista de projetos e repositórios públicos no GitHub de Diogo Sousa.",
-            "theme.toggle": "Alternar tema claro/escuro",
+            "meta.fortnite.title": "Fortnite — Diogo Sousa",
+            "meta.fortnite.desc": "Ilhas Fortnite criadas por @ribatexanos.",
             "nav.home": "Início",
             "home.bio": "Código, design e ideias em construção.",
             "home.fortnite.title": "Fortnite",
-            "home.projects.title": "Projetos",
-            "home.projects.subtitle": "Repositórios públicos no GitHub",
-            "projects.title": "Projetos",
+            "home.fortnite.subtitle": "Experiências em UEFN",
+            "home.projects.title": "Commits de sofá",
+            "home.projects.subtitle": "Coisas que foram parar ao GitHub",
+            "projects.title": "Commits de sofá",
             "projects.lead": "Feitos com café, curiosidade e muito vibe coding.",
             "projects.empty": "Sem projetos públicos de momento.",
-            "lang.switchAria": "Mudar idioma para inglês",
-            "lang.switchLabel": "PT"
+            "fortnite.lead": "Experiências com UEFN, feitas na brincadeira.",
+            "fortnite.snipe.desc": "Mapa Free-For-All apenas com snipers e picaretas.",
+            "fortnite.barrel.desc": "Mapa de minijogos / party game."
         },
         en: {
             "meta.home.title": "Diogo Sousa",
             "meta.home.desc": "Diogo Sousa — projects, Fortnite and social links.",
-            "meta.projects.title": "Projects — Diogo Sousa",
+            "meta.projects.title": "Couch commits — Diogo Sousa",
             "meta.projects.desc": "List of public GitHub projects and repositories by Diogo Sousa.",
-            "theme.toggle": "Toggle light/dark theme",
+            "meta.fortnite.title": "Fortnite — Diogo Sousa",
+            "meta.fortnite.desc": "Fortnite islands created by @ribatexanos.",
             "nav.home": "Home",
             "home.bio": "Code, design, and ideas in progress.",
             "home.fortnite.title": "Fortnite",
-            "home.projects.title": "Projects",
-            "home.projects.subtitle": "Public repositories on GitHub",
-            "projects.title": "Projects",
+            "home.fortnite.subtitle": "UEFN experiments",
+            "home.projects.title": "Couch commits",
+            "home.projects.subtitle": "Things that ended up on GitHub",
+            "projects.title": "Couch commits",
             "projects.lead": "Built with coffee, curiosity, and plenty of vibe coding.",
             "projects.empty": "No public projects at the moment.",
-            "lang.switchAria": "Switch language to Portuguese",
-            "lang.switchLabel": "EN"
+            "fortnite.lead": "UEFN experiments, built just for fun.",
+            "fortnite.snipe.desc": "Free-For-All map featuring snipers and pickaxes only.",
+            "fortnite.barrel.desc": "Party / minigame map."
         }
     };
 
-    const root = document.documentElement;
+    const META_KEYS = {
+        home: ["meta.home.title", "meta.home.desc"],
+        projects: ["meta.projects.title", "meta.projects.desc"],
+        fortnite: ["meta.fortnite.title", "meta.fortnite.desc"]
+    };
+
+    const langs = navigator.languages && navigator.languages.length
+        ? navigator.languages
+        : [navigator.language || "pt"];
+    const lang = langs[0].toLowerCase().startsWith("pt") ? "pt" : "en";
+    const dict = TRANSLATIONS[lang];
     const page = document.body.dataset.page || "home";
 
-    // Theme
-    const themeToggle = document.getElementById("themeToggle");
-    const savedTheme = localStorage.getItem("theme");
-    if (savedTheme === "light" || savedTheme === "dark") {
-        root.setAttribute("data-theme", savedTheme);
-    }
+    document.documentElement.setAttribute("lang", lang);
 
-    if (themeToggle) {
-        themeToggle.addEventListener("click", () => {
-            const current = root.getAttribute("data-theme");
-            const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-            const isDark = current ? current === "dark" : prefersDark;
-            const next = isDark ? "light" : "dark";
-            root.setAttribute("data-theme", next);
-            localStorage.setItem("theme", next);
-        });
-    }
+    const [titleKey, descKey] = META_KEYS[page] || META_KEYS.home;
+    document.title = dict[titleKey];
 
-    // Language detection & toggle
-    function detectLanguage() {
-        const saved = localStorage.getItem("lang");
-        if (saved === "pt" || saved === "en") return saved;
-        const langs = navigator.languages && navigator.languages.length
-            ? navigator.languages
-            : [navigator.language || "pt"];
-        return langs[0].toLowerCase().startsWith("pt") ? "pt" : "en";
-    }
+    const descMeta = document.querySelector('meta[name="description"]');
+    if (descMeta) descMeta.setAttribute("content", dict[descKey]);
 
-    const langToggle = document.getElementById("langToggle");
-
-    function applyLanguage(lang) {
-        const dict = TRANSLATIONS[lang] || TRANSLATIONS.pt;
-        root.setAttribute("lang", lang);
-
-        const titleKey = page === "projects" ? "meta.projects.title" : "meta.home.title";
-        const descKey = page === "projects" ? "meta.projects.desc" : "meta.home.desc";
-        document.title = dict[titleKey];
-        const descMeta = document.querySelector('meta[name="description"]');
-        if (descMeta) descMeta.setAttribute("content", dict[descKey]);
-
-        document.querySelectorAll("[data-i18n]").forEach((el) => {
-            const key = el.getAttribute("data-i18n");
-            if (dict[key]) el.textContent = dict[key];
-        });
-
-        document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
-            const key = el.getAttribute("data-i18n-aria");
-            if (dict[key]) {
-                el.setAttribute("aria-label", dict[key]);
-                el.setAttribute("title", dict[key]);
-            }
-        });
-
-        if (langToggle) {
-            langToggle.textContent = dict["lang.switchLabel"];
-            langToggle.setAttribute("aria-label", dict["lang.switchAria"]);
-            langToggle.setAttribute("title", dict["lang.switchAria"]);
-        }
-    }
-
-    let currentLang = detectLanguage();
-    applyLanguage(currentLang);
-
-    if (langToggle) {
-        langToggle.addEventListener("click", () => {
-            currentLang = currentLang === "pt" ? "en" : "pt";
-            localStorage.setItem("lang", currentLang);
-            applyLanguage(currentLang);
-        });
-    }
-
-    // Dynamic year
-    const yearEl = document.getElementById("year");
-    if (yearEl) yearEl.textContent = new Date().getFullYear();
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+    });
 })();
